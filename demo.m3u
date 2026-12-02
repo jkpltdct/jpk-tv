@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="demo-akamai" group-title="Demo – na żywo / live",Akamai Live Test
+https://cph-p2p-msl.akamaized.net/hls/live/2000341/test/master.m3u8
+#EXTINF:-1 tvg-id="demo-unified" group-title="Demo – na żywo / live",Unified Streaming Live Demo
+https://demo.unified-streaming.com/k8s/live/stable/live.isml/.m3u8
+#EXTINF:-1 tvg-id="demo-mux" group-title="Demo – na żywo / live",Big Buck Bunny (HLS test stream)
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="demo-apple" group-title="Demo – na żywo / live",Apple HLS Example (fMP4)
+https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
+#EXTINF:-1 group-title="Demo – filmy / movies",Big Buck Bunny (2008, Blender Foundation, CC BY 3.0)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 group-title="Demo – filmy / movies",Elephants Dream (2006, Blender Foundation, CC BY 2.5)
+https://archive.org/download/ElephantsDream/ed_hd.mp4
+#EXTINF:-1 group-title="Demo – filmy / movies",Sintel (2010, Blender Foundation, CC BY 3.0)
+https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4
+#EXTINF:-1 group-title="Demo – filmy / movies",Tears of Steel (2012, Blender Foundation, CC BY 3.0)
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov

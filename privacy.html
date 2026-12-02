@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności – JPK AI IPTV Media Player</title>
+<meta name="description" content="Polityka prywatności aplikacji JPK AI IPTV Media Player dla Android TV.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="top">
+  <a class="brand" href="./">JPK AI IPTV Media Player</a>
+  <nav><a href="privacy.html">Prywatność</a><a href="terms.html">Warunki</a><a href="open-source.html">Open source</a><a href="#en">English</a></nav>
+</header>
+
+<h1>Polityka prywatności</h1>
+<p class="muted">Aplikacja JPK AI IPTV Media Player (Android TV, pakiet <code>pl.jkptv</code>). Obowiązuje od 2 grudnia 2026 r., wersja aplikacji 0.38.0 i nowsze.</p>
+
+<h2>1. Kto odpowiada za dane</h2>
+<p>Autor aplikacji JPK AI IPTV Media Player – dane dewelopera są podane na stronie aplikacji w Google Play
+(sekcja „Informacje o deweloperze”). Kontakt w sprawach prywatności: adres e-mail dewelopera z Google Play
+albo <a href="https://github.com/jkpltdct/jpk-tv/issues">zgłoszenie w serwisie GitHub</a> (zgłoszenia są publiczne – nie wpisuj w nich danych osobowych).</p>
+
+<h2>2. Najważniejsze</h2>
+<ul>
+  <li>Aplikacja <strong>nie zbiera danych osobowych dla autora</strong>. Autor nie ma serwera, na który aplikacja wysyłałaby Twoje dane.
+      Jedyny wyjątek to zgłoszenie odpowiedzi AI, które wysyłasz sam (punkt 4).</li>
+  <li>Brak reklam, statystyk, śledzenia i profilowania. Dane nie są sprzedawane ani udostępniane w celach marketingowych.</li>
+  <li>Aplikacja nie dostarcza kanałów ani innych treści – łączy się z serwerami, które sam wskażesz.</li>
+</ul>
+
+<h2>3. Dane zapisane tylko na telewizorze</h2>
+<p>Adres serwera listy IPTV, login i hasło (hasło zaszyfrowane kluczem z Android Keystore), ustawienia, ulubione, postęp oglądania,
+plan przełączeń kanałów, pobrane opisy filmów, ostatnia Rozmowa AI (do wybrania „Nowa rozmowa”), adres, model i klucz API usługi AI
+(klucz zaszyfrowany), kolejka zgłoszeń odpowiedzi AI, informacja o zakupie pełnej wersji oraz log aplikacji (domyślnie wyłączony,
+hasła są w nim ukryte). Usuniesz je, czyszcząc dane aplikacji w ustawieniach telewizora albo odinstalowując aplikację.</p>
+
+<h2>4. Dane przesyłane do usług, które wybierasz lub uruchamiasz</h2>
+<table>
+  <tr><th>Usługa</th><th>Co trafia</th><th>Kiedy</th></tr>
+  <tr><td>Twój dostawca IPTV (serwer z Konfiguracji)</td><td>login i hasło, zapytania o listy, program TV, obraz i dźwięk. Połączenia są często nieszyfrowane (HTTP) – tak działa protokół Xtream Codes.</td><td>przy korzystaniu z list</td></tr>
+  <tr><td>Źródło programu TV (EPG)</td><td>pobranie pliku programu</td><td>gdy wpiszesz własny adres EPG</td></tr>
+  <tr><td>Rozpoznawanie mowy telewizora (zwykle Google)</td><td>Twoja wypowiedź – aplikacja nie zapisuje nagrań</td><td>po naciśnięciu „Mów”</td></tr>
+  <tr><td>Usługa AI, którą skonfigurujesz (np. OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, własny serwer)</td><td>treść pytań, kilka wcześniejszych wypowiedzi rozmowy, wyniki narzędzi aplikacji (np. tytuły znalezione na Twojej liście, program TV) i Twój klucz API. Obowiązuje polityka prywatności tej usługi.</td><td>w Wyszukiwaniu AI i Rozmowie AI</td></tr>
+  <tr><td>OpenStreetMap Nominatim i MET Norway</td><td>nazwa miasta (ustalenie położenia), potem współrzędne (prognoza pogody)</td><td>gdy pytasz AI o pogodę</td></tr>
+  <tr><td>Wikipedia</td><td>hasło, o które pyta AI</td><td>gdy AI sprawdza informacje</td></tr>
+  <tr><td>Formularz Google (Google LLC) – do autora</td><td>wybrany powód, treść zgłoszonego pytania i odpowiedzi oraz nazwa modelu AI; bez danych konta, adresu e-mail i identyfikatora urządzenia</td><td>tylko gdy wybierzesz „Zgłoś odpowiedź”</td></tr>
+  <tr><td>Google Play</td><td>zakup obsługuje Google; aplikacja dostaje tylko informację o zakupie (produkt, stan, token zakupu), nigdy dane karty. Obowiązuje polityka prywatności Google.</td><td>przy zakupie i sprawdzaniu pełnej wersji</td></tr>
+</table>
+<p>Głos AI syntezuje silnik mowy telewizora. Każdy serwer, z którym aplikacja się łączy, widzi adres IP Twojej sieci.</p>
+
+<h2>5. Zgłoszenia odpowiedzi AI</h2>
+<p>Zgłoszenia służą wyłącznie do poprawy filtrowania odpowiedzi AI (wymóg Google Play dla aplikacji z treściami generowanymi przez AI).
+Nie da się ich przypisać do konkretnej osoby. Przechowujemy je najdłużej 12 miesięcy.</p>
+
+<h2>6. Uprawnienia aplikacji</h2>
+<ul>
+  <li><strong>Internet</strong> – listy IPTV, program TV, usługi wymienione wyżej.</li>
+  <li><strong>Mikrofon</strong> – tylko po naciśnięciu „Mów”.</li>
+  <li><strong>Pliki multimedialne</strong> – ekran Media: odtwarzanie filmów, muzyki i zdjęć z USB i kart SD; pliki nie są wysyłane ani zmieniane.</li>
+  <li><strong>Budzik</strong> – zaplanowane przełączenie kanału.</li>
+  <li><strong>Płatności Google Play</strong> – pełna wersja.</li>
+</ul>
+
+<h2>7. Dzieci</h2>
+<p>Aplikacja nie jest przeznaczona dla dzieci (grupa docelowa 18+) i świadomie nie zbiera danych dzieci.</p>
+
+<h2>8. Twoje prawa</h2>
+<p>Zgodnie z RODO możesz pytać o dane, żądać ich usunięcia lub sprostowania i wnieść skargę do Prezesa Urzędu Ochrony Danych Osobowych.
+Autor nie przechowuje danych pozwalających Cię zidentyfikować; dane na telewizorze usuwasz sam (punkt 3).</p>
+
+<h2>9. Zmiany</h2>
+<p>Nowa wersja polityki pojawi się na tej stronie z nową datą obowiązywania.</p>
+
+<hr>
+
+<section id="en" class="lang">
+<h1>Privacy policy</h1>
+<p class="muted">JPK AI IPTV Media Player app (Android TV, package <code>pl.jkptv</code>). Effective 2 December 2026, app version 0.38.0 and later.</p>
+
+<h2>1. Who is responsible</h2>
+<p>The developer of JPK AI IPTV Media Player – developer details are listed on the app's Google Play page ("Developer information").
+Privacy contact: the developer e-mail address on Google Play or an <a href="https://github.com/jkpltdct/jpk-tv/issues">issue on GitHub</a> (issues are public – do not include personal data).</p>
+
+<h2>2. Key points</h2>
+<ul>
+  <li>The app <strong>does not collect personal data for the developer</strong>. The developer runs no server that the app would send your data to.
+      The only exception is an AI answer report you send yourself (section 4).</li>
+  <li>No ads, analytics, tracking or profiling. Data is not sold or shared for marketing.</li>
+  <li>The app provides no channels or other content – it connects only to servers you specify.</li>
+</ul>
+
+<h2>3. Data stored only on the TV</h2>
+<p>IPTV server address, user name and password (password encrypted with an Android Keystore key), settings, favourites, watch progress,
+scheduled channel switches, downloaded movie descriptions, the last AI chat (until you choose "New conversation"), AI service address,
+model and API key (key encrypted), the queue of AI answer reports, the full-version purchase state and the app log (off by default,
+passwords hidden). Clear the app data in the TV settings or uninstall the app to delete them.</p>
+
+<h2>4. Data sent to services you choose or use</h2>
+<table>
+  <tr><th>Service</th><th>What is sent</th><th>When</th></tr>
+  <tr><td>Your IPTV provider (server from Configuration)</td><td>user name and password, requests for playlists, TV guide, video and audio. Connections are often unencrypted (HTTP) – this is how the Xtream Codes protocol works.</td><td>when using playlists</td></tr>
+  <tr><td>TV guide (EPG) source</td><td>download of the guide file</td><td>when you enter your own EPG address</td></tr>
+  <tr><td>The TV's speech recognition (usually Google)</td><td>your speech – the app does not store recordings</td><td>after pressing "Speak"</td></tr>
+  <tr><td>The AI service you configure (e.g. OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, your own server)</td><td>your questions, a few earlier messages of the conversation, results of the app's tools (e.g. titles found in your list, the TV guide) and your API key. That service's privacy policy applies.</td><td>in AI search and AI chat</td></tr>
+  <tr><td>OpenStreetMap Nominatim and MET Norway</td><td>city name (to find its location), then coordinates (weather forecast)</td><td>when you ask the AI about the weather</td></tr>
+  <tr><td>Wikipedia</td><td>the term the AI looks up</td><td>when the AI checks facts</td></tr>
+  <tr><td>Google Form (Google LLC) – to the developer</td><td>the chosen reason, the reported question and answer and the AI model name; no account data, e-mail address or device identifier</td><td>only when you choose "Report answer"</td></tr>
+  <tr><td>Google Play</td><td>purchases are handled by Google; the app receives only purchase information (product, state, purchase token), never card details. Google's privacy policy applies.</td><td>when buying and checking the full version</td></tr>
+</table>
+<p>The AI voice is synthesised by the TV's speech engine. Every server the app connects to sees your network's IP address.</p>
+
+<h2>5. AI answer reports</h2>
+<p>Reports are used only to improve AI answer filtering (a Google Play requirement for apps with AI-generated content).
+They cannot be linked to a specific person and are kept for no longer than 12 months.</p>
+
+<h2>6. App permissions</h2>
+<ul>
+  <li><strong>Internet</strong> – IPTV playlists, TV guide and the services above.</li>
+  <li><strong>Microphone</strong> – only after pressing "Speak".</li>
+  <li><strong>Media files</strong> – the Media screen plays videos, music and photos from USB drives and SD cards; files are never uploaded or changed.</li>
+  <li><strong>Alarm</strong> – scheduled channel switching.</li>
+  <li><strong>Google Play billing</strong> – the full version.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>The app is not intended for children (target audience 18+) and does not knowingly collect children's data.</p>
+
+<h2>8. Your rights</h2>
+<p>Under the GDPR you may ask about your data, request deletion or correction and lodge a complaint with the Polish data protection
+authority (Prezes Urzędu Ochrony Danych Osobowych). The developer keeps no data that identifies you; you delete the data on the TV yourself (section 3).</p>
+
+<h2>9. Changes</h2>
+<p>A new version of this policy will be published on this page with a new effective date.</p>
+</section>
+
+<footer>© 2026 JPK AI IPTV Media Player</footer>
+</main>
+</body>
+</html>

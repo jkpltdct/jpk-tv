@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open source – JPK AI IPTV Media Player</title>
+<meta name="description" content="Biblioteki open source, licencje, źródła danych i kod źródłowy komponentów aplikacji JPK AI IPTV Media Player.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header class="top">
+  <a class="brand" href="./">JPK AI IPTV Media Player</a>
+  <nav><a href="privacy.html">Prywatność</a><a href="terms.html">Warunki</a><a href="open-source.html">Open source</a><a href="#en">English</a></nav>
+</header>
+
+<h1>Oprogramowanie open source i licencje</h1>
+<p>Pełne teksty licencji są też w aplikacji: Ustawienia → Prywatność i licencje → Licencje.</p>
+
+<h2>Biblioteki w aplikacji</h2>
+<table>
+  <tr><th>Komponent</th><th>Licencja</th><th>Kod źródłowy</th></tr>
+  <tr><td>libVLC (VideoLAN), <code>org.videolan.android:libvlc-all:3.7.2</code></td><td>LGPL-2.1 lub nowsza</td><td><a href="https://code.videolan.org/videolan/vlc-android">code.videolan.org/videolan/vlc-android</a>, <a href="https://code.videolan.org/videolan/vlc">code.videolan.org/videolan/vlc</a></td></tr>
+  <tr><td>AndroidX Media3 / ExoPlayer</td><td>Apache-2.0</td><td><a href="https://github.com/androidx/media">github.com/androidx/media</a></td></tr>
+  <tr><td>AndroidX, Jetpack Compose, Compose for TV</td><td>Apache-2.0</td><td><a href="https://android.googlesource.com/platform/frameworks/support">android.googlesource.com</a></td></tr>
+  <tr><td>OkHttp, Okio</td><td>Apache-2.0</td><td><a href="https://github.com/square/okhttp">github.com/square/okhttp</a></td></tr>
+  <tr><td>Kotlin, kotlinx.coroutines, kotlinx.serialization</td><td>Apache-2.0</td><td><a href="https://github.com/JetBrains/kotlin">github.com/JetBrains/kotlin</a></td></tr>
+  <tr><td>Coil</td><td>Apache-2.0</td><td><a href="https://github.com/coil-kt/coil">github.com/coil-kt/coil</a></td></tr>
+  <tr><td>Anthropic Java SDK</td><td>Apache-2.0 (wcześniejsze wersje – MIT)</td><td><a href="https://github.com/anthropics/anthropic-sdk-java">github.com/anthropics/anthropic-sdk-java</a></td></tr>
+  <tr><td>Google Play Billing Library</td><td>Android Software Development Kit License (Google)</td><td>–</td></tr>
+</table>
+
+<h3>libVLC (LGPL-2.1) – źródła</h3>
+<p>Aplikacja korzysta z libVLC jako osobnej biblioteki ładowanej dynamicznie (pliki <code>libvlc.so</code>, <code>libvlcjni.so</code>), bez zmian w jej kodzie.
+Kod źródłowy odpowiadający użytej wersji 3.7.2 jest dostępny w repozytoriach VideoLAN podanych wyżej. Na życzenie – przez co najmniej
+3 lata od ostatniego wydania aplikacji z tą biblioteką – przekażemy kopię pełnego kodu źródłowego tej wersji (kontakt poniżej), za
+opłatą nie wyższą niż koszt przekazania. Możesz zastąpić bibliotekę własną, zmodyfikowaną wersją.</p>
+
+<h2>Dane w Rozmowie AI</h2>
+<ul>
+  <li>Pogoda: <a href="https://api.met.no/">MET Norway</a> (Norweski Instytut Meteorologiczny), licencja <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+  <li>Położenie miast: <a href="https://nominatim.openstreetmap.org/">Nominatim</a>, © współtwórcy <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, licencja ODbL.</li>
+  <li>Informacje: <a href="https://www.wikipedia.org/">Wikipedia</a>, licencja <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+</ul>
+
+<h2>Lista demonstracyjna</h2>
+<p>Filmy Blender Foundation: Big Buck Bunny, Sintel, Tears of Steel (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>),
+Elephants Dream (<a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>), © Blender Foundation, <a href="https://www.blender.org/about/projects/">blender.org</a>.
+Strumienie testowe: Akamai, Unified Streaming, Mux, Apple – publiczne strumienie do testów odtwarzaczy.</p>
+
+<h2>JPK Screen Mirror Play</h2>
+<p>Osobna, darmowa aplikacja (odbiornik obrazu z iPhone'a i iPada na telewizorze) na licencji GPL-3.0, oparta na projektach open source
+UxPlay i android-airplay-server. Kod źródłowy i wydania: <a href="https://github.com/jkpltdct/jpk-screen-mirror-play">github.com/jkpltdct/jpk-screen-mirror-play</a>.</p>
+
+<h2>Kontakt</h2>
+<p>Adres e-mail dewelopera z Google Play albo <a href="https://github.com/jkpltdct/jpk-tv/issues">zgłoszenie w serwisie GitHub</a>.</p>
+
+<hr>
+
+<section id="en" class="lang">
+<h1>Open-source software and licences</h1>
+<p>Full licence texts are also in the app: Settings → Privacy and licences → Licences.</p>
+<p>The libraries, licences and source links are listed in the table above. libVLC (LGPL-2.1 or later) is used as a separate,
+dynamically loaded library (<code>libvlc.so</code>, <code>libvlcjni.so</code>) without modifications. The corresponding source code of
+version 3.7.2 is available in the VideoLAN repositories linked above. On request – for at least 3 years after the last app release
+that includes the library – we will provide a copy of the complete source code of that version (contact below) for a charge no more
+than the cost of providing it. You may replace the library with your own modified version.</p>
+<p>AI chat data: weather – MET Norway (CC BY 4.0); city locations – Nominatim, © OpenStreetMap contributors (ODbL);
+facts – Wikipedia (CC BY-SA 4.0). Demo playlist: Blender Foundation films (CC BY 3.0 / CC BY 2.5) and public player test streams
+(Akamai, Unified Streaming, Mux, Apple).</p>
+<p>JPK Screen Mirror Play is a separate, free app (iPhone/iPad screen receiver for the TV) licensed under GPL-3.0, based on the open-source
+projects UxPlay and android-airplay-server. Source code and releases:
+<a href="https://github.com/jkpltdct/jpk-screen-mirror-play">github.com/jkpltdct/jpk-screen-mirror-play</a>.</p>
+<p>Contact: the developer e-mail address on Google Play or an <a href="https://github.com/jkpltdct/jpk-tv/issues">issue on GitHub</a>.</p>
+</section>
+
+<footer>© 2026 JPK AI IPTV Media Player</footer>
+</main>
+</body>
+</html>
