@@ -14,7 +14,7 @@
 - Scheduled channel switching, picture-in-picture
 - Movies and series with posters, continue watching, favourites
 - Videos, music and photos from USB drives and SD cards
-- Interface languages: English, French, German, Polish, Spanish (following the TV)
+- Interface languages: English, French, German, Polish, Spanish (chosen from the TV language; any other TV language – English interface). The AI assistant still listens, answers and speaks in the TV language (e.g. Arabic, Chinese, Czech, Hindi, Italian, Portuguese, Turkish) if the TV supports speech in it
 
 ## Price
 
