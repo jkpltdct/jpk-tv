@@ -1,66 +1,149 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JPK AI IPTV Media Player</title>
-<meta name="description" content="JPK AI IPTV Media Player – odtwarzacz list IPTV dla Android TV. Aplikacja nie zawiera kanałów ani treści.">
+<title>JPK AI IPTV Media Player – IPTV player for Android TV and Google TV with an AI assistant</title>
+<meta name="description" content="Smart IPTV player for Android TV and Google TV: Xtream Codes, M3U and MAG playlists, TV guide (EPG), movies and series, pause and rewind live TV, picture-in-picture and an AI assistant that finds and opens what to watch. No channels included – use your own playlist.">
+<link rel="canonical" href="https://jkpltdct.github.io/jpk-tv/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JPK AI IPTV Media Player">
+<meta property="og:title" content="JPK AI IPTV Media Player – IPTV player for Android TV and Google TV">
+<meta property="og:description" content="Live TV, movies and series from your own playlist, a professional player and an AI assistant that finds and opens what to watch.">
+<meta property="og:url" content="https://jkpltdct.github.io/jpk-tv/">
+<meta property="og:image" content="https://jkpltdct.github.io/jpk-tv/img/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "JPK AI IPTV Media Player",
+      "alternateName": "JPK IPTV",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "IPTV player",
+      "operatingSystem": "Android TV, Google TV (Android 8.0 or newer)",
+      "url": "https://jkpltdct.github.io/jpk-tv/",
+      "image": "https://jkpltdct.github.io/jpk-tv/img/feature.jpg",
+      "screenshot": [
+        "https://jkpltdct.github.io/jpk-tv/img/1-home.jpg",
+        "https://jkpltdct.github.io/jpk-tv/img/2-tv-channels.jpg",
+        "https://jkpltdct.github.io/jpk-tv/img/3-movies.jpg",
+        "https://jkpltdct.github.io/jpk-tv/img/4-ai-chat.jpg",
+        "https://jkpltdct.github.io/jpk-tv/img/5-player.jpg"
+      ],
+      "description": "IPTV and media player for Android TV and Google TV. Plays live TV, movies and series from your own Xtream Codes, M3U or MAG playlist, with a TV guide (EPG), pause and rewind of live TV, picture-in-picture, scheduled channel switching and an optional AI assistant that searches your list and the TV guide, then switches to the channel or opens the movie. The app does not include any channels or content.",
+      "featureList": [
+        "Xtream Codes, M3U/M3U8 playlists and MAG (Stalker) portals, several lists",
+        "TV guide (EPG, XMLTV) with now/next and full programme",
+        "AI assistant by voice or keyboard that finds and opens channels, movies and series",
+        "Group search, favourite groups, group filters by name or country, custom group order",
+        "Subtitles and audio tracks, dialogue boost, night mode, dimming, 4K and HDR on supported TVs",
+        "Pause and rewind live TV with an optional channel buffer (RAM, internal storage or USB)",
+        "Scheduled channel switching and picture-in-picture",
+        "Movies and series with posters, continue watching, favourites",
+        "Videos, music and photos from USB drives and SD cards",
+        "Interface in English, French, German, Polish or Spanish"
+      ],
+      "inLanguage": ["en", "fr", "de", "pl", "es"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free download with a 14-day free trial of all features; then a yearly subscription or a one-time lifetime purchase via Google Play. No ads."
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What is JPK AI IPTV Media Player?", "acceptedAnswer": {"@type": "Answer", "text": "An IPTV and media player app for Android TV and Google TV. It plays live TV, movies and series from your own Xtream Codes, M3U or MAG playlist and has an optional AI assistant that finds what to watch and opens it."}},
+        {"@type": "Question", "name": "Does the app include channels?", "acceptedAnswer": {"@type": "Answer", "text": "No. The app does not include any channels, movies or other content. Use only playlists you are entitled to, for example from your legal IPTV provider."}},
+        {"@type": "Question", "name": "Which devices does it run on?", "acceptedAnswer": {"@type": "Answer", "text": "TVs, set-top boxes and streaming sticks with Android TV or Google TV, Android 8.0 or newer, operated with the remote."}},
+        {"@type": "Question", "name": "Which playlist formats are supported?", "acceptedAnswer": {"@type": "Answer", "text": "Xtream Codes, M3U/M3U8 playlists (address or file) and MAG (Stalker) portals, with a TV guide from the provider or an XMLTV source."}},
+        {"@type": "Question", "name": "What can the AI assistant do?", "acceptedAnswer": {"@type": "Answer", "text": "By voice or keyboard it searches your list and the TV guide, recommends something to watch, switches to a channel or opens a movie or series, and answers questions about the weather and facts with sources. It answers in your TV language and works with the AI service you choose (e.g. OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, DeepSeek or a local server such as Ollama or LM Studio) with your own API key."}},
+        {"@type": "Question", "name": "Can I pause and rewind live TV?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. With optional channel buffering you can pause and rewind live TV and set the delay; the buffer can use RAM, internal storage or a USB drive."}},
+        {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "All features are free for 14 days, then you can choose a yearly subscription or a one-time lifetime purchase via Google Play. There are no ads."}}
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <main>
 <header class="top">
   <a class="brand" href="./">JPK AI IPTV Media Player</a>
-  <nav><a href="privacy.html">Prywatność</a><a href="terms.html">Warunki</a><a href="open-source.html">Open source</a><a href="#en">English</a></nav>
+  <nav><a href="privacy.html#en">Privacy</a><a href="terms.html#en">Terms</a><a href="open-source.html#en">Open source</a><a href="#pl" hreflang="pl">Polski</a></nav>
 </header>
 
 <h1>JPK AI IPTV Media Player</h1>
-<p>Odtwarzacz list IPTV (Xtream Codes, M3U, Stalker/MAG) dla telewizorów z Android TV i Google TV:
-telewizja na żywo z opóźnieniem i przewijaniem, program TV (EPG), filmy i seriale, okienko PiP,
-pliki z USB oraz Rozmowa AI i Wyszukiwanie AI.</p>
+<p class="lead">A smart IPTV player for Android TV and Google TV, built for the remote: fast, clear and easy to set up.
+Watch live TV, movies and series from your own playlist – and let the AI assistant find something to watch and turn it on for you.</p>
 
-<div class="card">
-  <strong>Aplikacja nie zawiera żadnych kanałów, filmów ani innych treści</strong> i nie jest powiązana z żadnym
-  dostawcą IPTV ani nadawcą. Do działania potrzebna jest Twoja własna, legalna lista od dostawcy, z którego usług korzystasz.
-  Rozmowa AI wymaga własnego klucza wybranej usługi AI (np. OpenAI, Anthropic, Google Gemini, Groq).
-</div>
-
-<h2>Dokumenty</h2>
-<ul>
-  <li><a href="privacy.html">Polityka prywatności</a></li>
-  <li><a href="terms.html">Warunki korzystania</a></li>
-  <li><a href="open-source.html">Oprogramowanie open source, licencje i źródła</a></li>
-</ul>
-
-<h2>Lista demonstracyjna</h2>
-<p>Do wypróbowania aplikacji bez własnej listy: legalne strumienie testowe i filmy Blender Foundation (licencja Creative Commons).</p>
-<ol>
-  <li>W aplikacji otwórz <strong>Konfiguracja</strong> i wybierz rodzaj listy <strong>M3U</strong>.</li>
-  <li>Jako adres listy wpisz <code>https://jkpltdct.github.io/jpk-tv/demo.m3u</code> i zapisz.</li>
-  <li>Kanały testowe są w <strong>TV</strong>, filmy – w <strong>Filmy</strong>.</li>
-</ol>
-
-<h2>Kontakt</h2>
-<p>Adres e-mail dewelopera jest podany na stronie aplikacji w Google Play. Pytania i zgłoszenia możesz też zostawić
-w <a href="https://github.com/jkpltdct/jpk-tv/issues">zgłoszeniach (Issues) tego repozytorium</a> – są publiczne, więc nie wpisuj w nich danych osobowych ani haseł.</p>
-
-<hr>
-
-<section id="en" class="lang">
-<h1>JPK AI IPTV Media Player</h1>
-<p>An IPTV playlist player (Xtream Codes, M3U, Stalker/MAG) for Android TV and Google TV: live TV with delay and rewind,
-TV guide (EPG), movies and series, picture-in-picture, files from USB, plus AI chat and AI search.</p>
 <div class="card">
   <strong>The app does not include any channels, movies or other content</strong> and is not affiliated with any IPTV provider
-  or broadcaster. You need your own, legal playlist from a provider you subscribe to. AI chat requires your own key for the
-  AI service you choose (e.g. OpenAI, Anthropic, Google Gemini, Groq).
+  or broadcaster. You need your own, legal playlist from a provider you subscribe to. The AI assistant is optional and uses your own key
+  for the AI service you choose (e.g. OpenAI, Anthropic, Google Gemini, Groq).
 </div>
+
+<h2>Why JPK</h2>
+<ul class="features">
+  <li><strong>Talk to the AI assistant.</strong> Ask “Is there a comedy on tonight?” – it checks the TV guide and your list, then switches to the channel or opens the movie.</li>
+  <li><strong>Groups under control.</strong> Search groups by name, show only the groups you want (e.g. by country), keep favourite groups on top and sort the rest A–Z or in your own order.</li>
+  <li><strong>Professional player.</strong> Subtitles and audio tracks, dialogue boost, night mode, dimming, fast seeking, 4K and HDR on supported TVs, two playback engines.</li>
+  <li><strong>Pause and rewind live TV.</strong> Optional channel buffering with adjustable delay – in RAM, internal storage or on USB.</li>
+  <li><strong>Plan your evening.</strong> Scheduled channel switching and picture-in-picture while you browse.</li>
+  <li><strong>Set it up your way.</strong> Filters for channels, movies and series, favourites, dark or light theme.</li>
+</ul>
+
+<h2>Screenshots</h2>
+<div class="shots">
+  <figure><img src="img/1-home.jpg" width="1920" height="1080" loading="lazy" alt="Home screen with TV, Movies, Series and Media tiles"><figcaption>Home screen</figcaption></figure>
+  <figure><img src="img/2-tv-channels.jpg" width="1920" height="1080" loading="lazy" alt="TV channels with groups and the TV guide"><figcaption>Live TV with the TV guide</figcaption></figure>
+  <figure><img src="img/3-movies.jpg" width="1920" height="1080" loading="lazy" alt="Movies with posters and continue watching"><figcaption>Movies and series</figcaption></figure>
+  <figure><img src="img/4-ai-chat.jpg" width="1920" height="1080" loading="lazy" alt="AI chat answering what is on tonight"><figcaption>AI assistant</figcaption></figure>
+  <figure><img src="img/5-player.jpg" width="1920" height="1080" loading="lazy" alt="Movie player with subtitles, audio and sound options"><figcaption>Player options</figcaption></figure>
+</div>
+<p class="muted">Screenshots use invented channel names and titles.</p>
+
+<h2>Features</h2>
+<ul>
+  <li>Xtream Codes, M3U/M3U8 playlists and MAG (Stalker) portals – several lists, switch anytime</li>
+  <li>TV guide (EPG) with now/next, full programme and group overview</li>
+  <li>Movies and series with posters, search by title, genre and actor/director</li>
+  <li>Continue watching, favourites and watched marks</li>
+  <li>Media: videos, music and photos from USB drives and SD cards</li>
+  <li>Interface in your TV language: English, French, German, Polish or Spanish (other languages – English)</li>
+</ul>
+
+<h2>AI assistant (optional)</h2>
+<ul>
+  <li>AI search and AI chat by voice or keyboard – the assistant answers in your TV language</li>
+  <li>Weather and facts with sources (MET Norway, Wikipedia)</li>
+  <li>Works with the AI service you choose: OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, DeepSeek or your own server (e.g. Ollama, LM Studio) – requires your own API key</li>
+  <li>Report any inappropriate AI answer with one click</li>
+</ul>
+
+<h2>Price</h2>
+<p>All features are free for 14 days. Then choose a yearly subscription or a one-time lifetime purchase via Google Play. No ads, no tracking, no account required.
+The app is coming to Google Play for Android TV and Google TV.</p>
+
+<h2>FAQ</h2>
+<details><summary>Does the app include channels?</summary><p>No. Use only playlists you are entitled to, for example from your legal IPTV provider.</p></details>
+<details><summary>Which devices does it run on?</summary><p>TVs, set-top boxes and streaming sticks with Android TV or Google TV, Android 8.0 or newer.</p></details>
+<details><summary>Which playlist formats are supported?</summary><p>Xtream Codes, M3U/M3U8 (address or file) and MAG (Stalker) portals, with a TV guide from the provider or an XMLTV source.</p></details>
+<details><summary>What can the AI assistant do?</summary><p>It searches your list and the TV guide, recommends something to watch, switches to a channel or opens a movie or series, and answers questions about the weather and facts with sources – in your TV language.</p></details>
+<details><summary>Can I pause and rewind live TV?</summary><p>Yes, with optional channel buffering (RAM, internal storage or USB) and an adjustable delay.</p></details>
+
 <h2>Documents</h2>
 <ul>
   <li><a href="privacy.html#en">Privacy policy</a></li>
   <li><a href="terms.html#en">Terms of use</a></li>
   <li><a href="open-source.html#en">Open-source software, licences and sources</a></li>
 </ul>
+
 <h2>Demo playlist (for reviewers)</h2>
 <p>Legal test streams and Blender Foundation films (Creative Commons licence).</p>
 <ol>
@@ -68,9 +151,57 @@ TV guide (EPG), movies and series, picture-in-picture, files from USB, plus AI c
   <li>Enter the playlist address <code>https://jkpltdct.github.io/jpk-tv/demo.m3u</code> and save.</li>
   <li>Test channels are under <strong>TV</strong>, films under <strong>Movies</strong>.</li>
 </ol>
+
 <h2>Contact</h2>
 <p>The developer's e-mail address is listed on the app's Google Play page. You can also open an
 <a href="https://github.com/jkpltdct/jpk-tv/issues">issue in this repository</a> – issues are public, so do not include personal data or passwords.</p>
+
+<hr>
+
+<section id="pl" class="lang" lang="pl">
+<h1>JPK AI IPTV Media Player</h1>
+<p>Inteligentny odtwarzacz IPTV dla Android TV i Google TV, stworzony do obsługi pilotem: szybki, czytelny i prosty w konfiguracji.
+Oglądaj telewizję na żywo, filmy i seriale z własnej listy – a asystent AI znajdzie coś do obejrzenia i sam to włączy.</p>
+<div class="card">
+  <strong>Aplikacja nie zawiera żadnych kanałów, filmów ani innych treści</strong> i nie jest powiązana z żadnym
+  dostawcą IPTV ani nadawcą. Do działania potrzebna jest Twoja własna, legalna lista od dostawcy, z którego usług korzystasz.
+  Asystent AI jest opcjonalny i wymaga własnego klucza wybranej usługi AI (np. OpenAI, Anthropic, Google Gemini, Groq).
+</div>
+<h2>Dlaczego JPK</h2>
+<ul class="features">
+  <li><strong>Rozmawiaj z asystentem AI.</strong> Zapytaj „Czy dziś wieczorem leci jakaś komedia?” – sprawdzi program TV i Twoją listę, a potem przełączy kanał albo otworzy film.</li>
+  <li><strong>Grupy pod kontrolą.</strong> Wyszukiwanie grup po nazwie, tylko wybrane grupy (np. z danego kraju), ulubione grupy na górze, reszta alfabetycznie albo we własnej kolejności.</li>
+  <li><strong>Profesjonalny odtwarzacz.</strong> Napisy i ścieżki dźwiękowe, wzmocnienie dialogów, tryb nocny, przyciemnianie, szybkie przewijanie, 4K i HDR na obsługujących je telewizorach, dwa silniki odtwarzania.</li>
+  <li><strong>Pauza i przewijanie telewizji na żywo.</strong> Opcjonalne buforowanie kanałów z regulowanym opóźnieniem – w RAM, pamięci wewnętrznej albo na USB.</li>
+  <li><strong>Zaplanuj wieczór.</strong> Zaplanowane przełączanie kanałów i obraz w obrazie (PiP) podczas przeglądania.</li>
+  <li><strong>Ustaw po swojemu.</strong> Filtry kanałów, filmów i seriali, ulubione, ciemny lub jasny motyw.</li>
+</ul>
+<h2>Funkcje</h2>
+<ul>
+  <li>Listy Xtream Codes, M3U/M3U8 i portale MAG (Stalker) – kilka list, przełączanie w każdej chwili</li>
+  <li>Program TV (EPG): co teraz i co dalej, pełny program i przegląd grupy</li>
+  <li>Filmy i seriale z plakatami, wyszukiwanie po tytule, gatunku oraz aktorze lub reżyserze</li>
+  <li>Media: filmy, muzyka i zdjęcia z pendrive’ów i kart SD</li>
+  <li>Język interfejsu jak w telewizorze: angielski, francuski, hiszpański, niemiecki lub polski (inne języki – angielski); asystent AI odpowiada w języku telewizora</li>
+</ul>
+<h2>Cena</h2>
+<p>Wszystkie funkcje za darmo przez 14 dni, potem subskrypcja roczna albo jednorazowy zakup na zawsze w Google Play. Bez reklam, bez śledzenia, bez zakładania konta.</p>
+<h2>Dokumenty</h2>
+<ul>
+  <li><a href="privacy.html">Polityka prywatności</a></li>
+  <li><a href="terms.html">Warunki korzystania</a></li>
+  <li><a href="open-source.html">Oprogramowanie open source, licencje i źródła</a></li>
+</ul>
+<h2>Lista demonstracyjna</h2>
+<p>Do wypróbowania aplikacji bez własnej listy: legalne strumienie testowe i filmy Blender Foundation (licencja Creative Commons).</p>
+<ol>
+  <li>W aplikacji otwórz <strong>Konfiguracja</strong> i wybierz rodzaj listy <strong>M3U</strong>.</li>
+  <li>Jako adres listy wpisz <code>https://jkpltdct.github.io/jpk-tv/demo.m3u</code> i zapisz.</li>
+  <li>Kanały testowe są w <strong>TV</strong>, filmy – w <strong>Filmy</strong>.</li>
+</ol>
+<h2>Kontakt</h2>
+<p>Adres e-mail dewelopera jest podany na stronie aplikacji w Google Play. Pytania i zgłoszenia możesz też zostawić
+w <a href="https://github.com/jkpltdct/jpk-tv/issues">zgłoszeniach (Issues) tego repozytorium</a> – są publiczne, więc nie wpisuj w nich danych osobowych ani haseł.</p>
 </section>
 
 <footer>© 2026 JPK AI IPTV Media Player. Android TV and Google TV are trademarks of Google LLC.</footer>

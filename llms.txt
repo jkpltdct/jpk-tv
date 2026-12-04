@@ -1,0 +1,28 @@
+# JPK AI IPTV Media Player
+
+> IPTV and media player app for Android TV and Google TV (Android 8.0+) with an optional AI assistant. It plays live TV, movies and series from the user's own Xtream Codes, M3U/M3U8 or MAG (Stalker) playlist. The app does not include any channels or content.
+
+## What it does
+
+- Live TV with a TV guide (EPG, XMLTV): now/next, full programme, group overview
+- AI assistant by voice or keyboard: searches the user's list and the TV guide, recommends something to watch, switches to the channel or opens the movie or series; weather (MET Norway) and facts (Wikipedia) with sources; answers in the TV language
+- AI services: OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, DeepSeek or a local server (Ollama, LM Studio) – with the user's own API key
+- Groups under control: group search, show only chosen groups (e.g. by country), favourite groups on top, A–Z or custom order
+- Player: subtitles and audio tracks, dialogue boost, night mode, dimming, fast seeking, 4K and HDR on supported TVs, two playback engines
+- Pause and rewind live TV with an optional channel buffer (RAM, internal storage or USB)
+- Scheduled channel switching, picture-in-picture
+- Movies and series with posters, continue watching, favourites
+- Videos, music and photos from USB drives and SD cards
+- Interface languages: English, French, German, Polish, Spanish (following the TV)
+
+## Price
+
+Free download; all features free for 14 days, then a yearly subscription or a one-time lifetime purchase via Google Play. No ads, no tracking, no account.
+
+## Links
+
+- [Home page](https://jkpltdct.github.io/jpk-tv/)
+- [Privacy policy](https://jkpltdct.github.io/jpk-tv/privacy.html)
+- [Terms of use](https://jkpltdct.github.io/jpk-tv/terms.html)
+- [Open-source licences](https://jkpltdct.github.io/jpk-tv/open-source.html)
+- [Demo playlist (legal test streams)](https://jkpltdct.github.io/jpk-tv/demo.m3u)

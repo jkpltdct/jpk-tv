@@ -1,13 +1,26 @@
-# JPK AI IPTV Media Player – strona
+# JPK AI IPTV Media Player
 
-Strona aplikacji JPK AI IPTV Media Player (Android TV): https://jkpltdct.github.io/jpk-tv/
+IPTV and media player for **Android TV and Google TV** with an optional **AI assistant**.
+Website: https://jkpltdct.github.io/jpk-tv/
 
-- `index.html` – opis aplikacji, lista demonstracyjna, kontakt
-- `privacy.html` – polityka prywatności (PL/EN)
-- `terms.html` – warunki korzystania (PL/EN)
-- `open-source.html` – biblioteki open source, licencje, źródła libVLC, źródła danych
-- `demo.m3u` – legalna lista demonstracyjna (strumienie testowe i filmy Blender Foundation, CC BY)
+- Xtream Codes, M3U/M3U8 playlists and MAG (Stalker) portals, TV guide (EPG)
+- AI assistant by voice or keyboard – finds what to watch, switches to the channel or opens the movie (your own API key: OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, DeepSeek, Ollama, LM Studio)
+- Professional player: subtitles and audio tracks, dialogue boost, night mode, 4K and HDR on supported TVs
+- Pause and rewind live TV (channel buffering), scheduled channel switching, picture-in-picture
+- Group search, favourite groups, group filters, custom group order
+- Interface in English, French, German, Polish or Spanish
 
-Aplikacja nie zawiera kanałów ani treści. Kod aplikacji nie jest częścią tego repozytorium.
+**The app does not include any channels or content.** Use only playlists you are entitled to.
 
-The app does not include any channels or content. The app's source code is not part of this repository.
+## This repository
+
+The app's website (GitHub Pages). The app's source code is not part of this repository.
+
+- `index.html` – description, screenshots, FAQ, demo playlist, contact (EN/PL)
+- `privacy.html`, `terms.html`, `open-source.html` – privacy policy, terms of use, open-source licences (PL/EN)
+- `demo.m3u` – legal demo playlist (test streams and Blender Foundation films, CC BY)
+- `llms.txt`, `sitemap.xml` – summary for AI assistants and the sitemap for search engines
+
+---
+
+Strona aplikacji JPK AI IPTV Media Player (Android TV / Google TV). Aplikacja nie zawiera kanałów ani treści; kod aplikacji nie jest częścią tego repozytorium.
