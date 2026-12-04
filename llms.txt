@@ -6,7 +6,7 @@
 
 - Live TV with a TV guide (EPG, XMLTV): now/next, full programme, group overview
 - AI assistant by voice or keyboard: searches the user's list and the TV guide, recommends something to watch, switches to the channel or opens the movie or series; weather (MET Norway) and facts (Wikipedia) with sources; answers in the TV language
-- Animated AI host in the AI chat: a hologram face made of thousands of light points (female or male, matching the chosen voice) or a lighter light orb; it listens, thinks, speaks (mouth follows the speech) and reacts to results; can be turned off in Settings
+- Animated AI host in the AI chat: a hologram face made of thousands of light points (female or male, matching the chosen voice) , a lighter light orb or JPK TV Buddy (a friendly animated little TV); it listens, thinks, speaks (mouth follows the speech) and reacts to results; can be turned off in Settings
 - AI services: OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, Mistral, DeepSeek or a local server (Ollama, LM Studio) – with the user's own API key
 - Groups under control: group search, show only chosen groups (e.g. by country), favourite groups on top, A–Z or custom order
 - Player: subtitles and audio tracks, dialogue boost, night mode, dimming, fast seeking, 4K and HDR on supported TVs, two playback engines
