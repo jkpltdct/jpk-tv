@@ -26,4 +26,4 @@ Free download; all features free for 14 days, then a yearly subscription or a on
 - [Privacy policy](https://jkpltdct.github.io/jpk-tv/privacy.html)
 - [Terms of use](https://jkpltdct.github.io/jpk-tv/terms.html)
 - [Open-source licences](https://jkpltdct.github.io/jpk-tv/open-source.html)
-- [Demo playlist (legal test streams)](https://jkpltdct.github.io/jpk-tv/demo.m3u)
+- [Demo playlist (legal test streams)](https://jkpltdct.github.io/jpk-tv/demo.m3u) – with it active, the app runs in demo mode: all features work without a purchase
