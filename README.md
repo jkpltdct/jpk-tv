@@ -1,6 +1,6 @@
 # JPK AI IPTV Media Player
 
-IPTV and media player for **Android TV and Google TV** with an optional **AI assistant**.
+IPTV and media player for **Android TV and Google TV**, also on **Android tablets and phones** (touch), with an optional **AI assistant**.
 Website: https://jkpltdct.github.io/jpk-tv/
 
 - Xtream Codes, M3U/M3U8 playlists and MAG (Stalker) portals, TV guide (EPG)
