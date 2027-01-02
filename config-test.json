@@ -1,0 +1,7 @@
+{
+  "_opis": "Plik TESTOWY – czytają go tylko urządzenia z włączonym trybem testowym (Ustawienia → Wersja aplikacji → 7 × OK → kod). Te same pola co config.json (bez testCodeHash). Po testach przywrócić wartości jak w config.json.",
+  "paywallFrom": null,
+  "noticeDays": 14,
+  "earlyAccessUntil": null,
+  "lockedFeatures": ["lists", "live", "movies", "series", "ai", "media", "phone"]
+}

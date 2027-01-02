@@ -1,6 +1,8 @@
 {
-  "_opis": "Plik ustawień JPK AI IPTV Media Player (od wersji 0.47.6), sprawdzany przez aplikację raz dziennie. paywallFrom – dzień startu płatności RRRR-MM-DD (null = aplikacja darmowa); noticeDays – ile dni wcześniej aplikacja zapowiada płatności; earlyAccessUntil – do którego dnia (włącznie) pierwsi użytkownicy (sprzed zapowiedzi) mają pełną wersję za darmo (null = bez nagrody). PRZED wpisaniem daty: status Trader w Play Console, aktywne produkty jpk_premium i jpk_lifetime, nowa ankieta oceny treści (zakupy: Yes), opisy sklepu z akapitem o pełnej wersji.",
+  "_opis": "Plik ustawień JPK AI IPTV Media Player (od wersji 0.47.6), sprawdzany przez aplikację raz dziennie. paywallFrom – dzień startu płatności RRRR-MM-DD (null = aplikacja darmowa); noticeDays – ile dni wcześniej aplikacja zapowiada płatności; earlyAccessUntil – do którego dnia (włącznie) pełną wersję za darmo mają wszyscy, którzy uruchomili aplikację przed startem płatności (null = bez nagrody); lockedFeatures – płatne funkcje: lists (dodanie własnej listy), live, movies, series, ai, media, phone (brak pola = wszystkie); testCodeHash – skrót kodu trybu testowego (config-test.json). PRZED wpisaniem daty: status Trader w Play Console, aktywne produkty jpk_premium i jpk_lifetime, ankieta oceny treści (zakupy: Yes), opisy sklepu z akapitem o pełnej wersji, zdanie o zakupach w App access.",
   "paywallFrom": null,
   "noticeDays": 14,
-  "earlyAccessUntil": null
+  "earlyAccessUntil": null,
+  "lockedFeatures": ["lists", "live", "movies", "series", "ai", "media", "phone"],
+  "testCodeHash": "7b21c3e90fd25f7463636740ae66d900b49aca0c6555afbd9f92b3b9dd9321fa"
 }
