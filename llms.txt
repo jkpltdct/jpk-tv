@@ -18,7 +18,7 @@
 
 ## Price
 
-Free download; all features free for 14 days, then a yearly subscription or a one-time lifetime purchase via Google Play. No ads, no tracking, no account.
+Free – all features, no purchase needed. No ads, no tracking, no account. A paid full version, if ever introduced, will be announced in advance; existing users will get a free period of the full version.
 
 ## Links
 
@@ -26,4 +26,4 @@ Free download; all features free for 14 days, then a yearly subscription or a on
 - [Privacy policy](https://jkpltdct.github.io/jpk-tv/privacy.html)
 - [Terms of use](https://jkpltdct.github.io/jpk-tv/terms.html)
 - [Open-source licences](https://jkpltdct.github.io/jpk-tv/open-source.html)
-- [Demo playlist (legal test streams)](https://jkpltdct.github.io/jpk-tv/demo.m3u) – with it active, the app runs in demo mode: all features work without a purchase
+- [Demo playlist (legal test streams)](https://jkpltdct.github.io/jpk-tv/demo.m3u) – always works without a purchase
